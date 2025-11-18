@@ -1,0 +1,24 @@
+[project]
+name = "fastapi-game"
+version = "0.1.0"
+description = "REST API using FastAPI and SOLID concepts applied to a multiplayer game"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "alembic>=1.17.2",
+    "cryptography>=46.0.3",
+    "fastapi>=0.121.2",
+    "passlib[bcrypt]>=1.7.4",
+    "pymysql>=1.1.2",
+    "python-jose[cryptography]>=3.5.0",
+    "sqlalchemy>=2.0.44",
+    "uvicorn[standard]>=0.38.0",
+]
+
+[dependency-groups]
+dev = [
+    "debugpy>=1.8.17",
+]
+
+[project.scripts]
+serve = "uvicorn app.main:app --reload"
